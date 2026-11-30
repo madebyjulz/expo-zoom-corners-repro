@@ -31,6 +31,8 @@ The destination reaches full size about 0.5 s before the transition completes. F
 | Without `AppleZoomTarget` (real speed) | [`media/zoom-realtime-without-zoom-target.mp4`](media/zoom-realtime-without-zoom-target.mp4) |
 | Side by side, with vs without `AppleZoomTarget` (1× then 4× slow) | [`media/compare-with-vs-without-zoom-target.mp4`](media/compare-with-vs-without-zoom-target.mp4) |
 
+![with vs without AppleZoomTarget](media/compare-with-vs-without-zoom-target.gif)
+
 Top-left corner, one frame per tile at 30 fps. Tiles marked **ROUNDED** are frames where the destination is already at full size (its top edge is dark) but the corner still shows the light list screen:
 
 ![corner frames](media/corner-frames.png)
